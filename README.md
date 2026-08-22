@@ -170,18 +170,6 @@ Power BI • DAX • Power Query • Data Modeling • Dashboard Design • Busi
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Deepmaisuriya&show_icons=true&hide_border=true&count_private=true" alt="Deep Maisuriya GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepmaisuriya&layout=compact&hide_border=true" alt="Top Languages"/>
-</p>
-
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
