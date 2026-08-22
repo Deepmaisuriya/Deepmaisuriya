@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Deep Maisuriya 👋
 
-<!--
-**Deepmaisuriya/Deepmaisuriya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Python | SQL | Excel | Power BI
 
-Here are some ideas to get you started:
+I'm a B.Tech CSE graduate specializing in IoT, passionate about
+Data Analytics, Business Intelligence, and turning data into
+actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+
+- 🎓 B.Tech CSE — Parul University
+- 📊 Focused on Data Analytics & Business Intelligence
+- 🐍 Python | Pandas | NumPy | Matplotlib
+- 🗄️ SQL | PostgreSQL
+- 📈 Excel | Power BI | Tableau
+- 🌐 GitHub | LinkedIn | Portfolio
+
+---
+
+## 🛠️ Tech Stack
+
+Python • SQL • Excel • Power BI • Tableau
+Pandas • NumPy • Matplotlib • PostgreSQL
+Git • GitHub
+
+---
+
+## 📊 Featured Projects
+
+### 📌 FinSight — Finance Analysis Dashboard
+Power BI dashboard for financial transaction and business
+performance analysis.
+
+### 📌 Job Market Analytics Dashboard
+Data analysis project exploring job applications,
+interview calls, selection patterns and hiring trends.
+
+### 📌 Tours & Travel Website
+Responsive ReactJS frontend project.
+
+---
+
+## 📈 GitHub Stats
+
+---
+
+## 🤝 Connect With Me
+
+LinkedIn | Portfolio | GitHub
