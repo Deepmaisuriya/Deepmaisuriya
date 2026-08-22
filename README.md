@@ -22,8 +22,10 @@ Data Analyst | Python | SQL | Excel | Power BI
 - 🐍 Skilled in Python, Pandas and NumPy for data analysis
 - 🗄️ Experienced with SQL, MySQL and PostgreSQL
 - 📈 Building interactive dashboards using Power BI and Excel
+- 📊 Interested in data visualization and business intelligence
+- 🌐 Familiar with HTML, CSS, JavaScript and React
 - 🔍 Interested in transforming raw data into meaningful business insights
-- 🚀 Continuously building real-world data analytics projects
+- 🚀 Continuously building real-world projects and improving my analytical skills
 
 ---
 
@@ -47,6 +49,10 @@ Data Analyst | Python | SQL | Excel | Power BI
   <a href="https://matplotlib.org/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib"/>
   </a>
+
+  <a href="https://seaborn.pydata.org/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/doc/_static/logo-wide-lightbg.svg" width="100" height="40" alt="Seaborn"/>
+  </a>
 </p>
 
 ### 🗄️ SQL & Databases
@@ -69,7 +75,27 @@ Data Analyst | Python | SQL | Excel | Power BI
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
 </p>
 
-### 🔧 Tools
+### 🌐 Web Development
+
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45" alt="HTML5"/>
+  </a>
+
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45" alt="CSS3"/>
+  </a>
+
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+  </a>
+
+  <a href="https://react.dev/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/>
+  </a>
+</p>
+
+### 🔧 Tools & Platforms
 
 <p align="left">
   <a href="https://git-scm.com/" target="_blank">
@@ -95,16 +121,19 @@ Data Analyst | Python | SQL | Excel | Power BI
 
 An end-to-end data analytics project focused on understanding customer purchasing behavior and identifying patterns that can support better business decisions.
 
-**Key Analysis:**
+#### 🔍 Key Analysis
+
 - Analyzed customer demographics and purchasing patterns
 - Examined spending behavior across different customer segments
 - Identified high-value customers and purchasing trends
 - Analyzed product categories and customer preferences
 - Performed data cleaning and exploratory data analysis
 - Created visualizations to communicate important business insights
+- Used data-driven analysis to identify customer behavior patterns
 
-**Skills Demonstrated:**  
-Data Cleaning • Exploratory Data Analysis • Data Visualization • Customer Segmentation • Business Insights
+#### 💡 Skills Demonstrated
+
+`Data Cleaning` `EDA` `Data Visualization` `Customer Analysis` `Business Insights` `Python` `SQL`
 
 ---
 
@@ -112,30 +141,36 @@ Data Cleaning • Exploratory Data Analysis • Data Visualization • Customer 
 
 **Tools:** Power BI, Power Query, DAX, Data Modeling
 
-An interactive financial analytics dashboard designed to provide a centralized view of transaction performance, customer behavior and regional business performance.
+An interactive finance analytics dashboard designed to provide a centralized view of financial transactions, customer behavior, transaction performance, and regional business performance.
 
-**Key Analysis:**
-- Monitored total transactions and financial performance
-- Analyzed monthly transaction trends and growth
-- Compared successful, failed and pending transactions
+#### 🔍 Key Analysis
+
+- Monitored overall financial performance
+- Analyzed transaction growth and transaction volume
+- Evaluated monthly transaction trends
+- Compared successful, failed, and pending transactions
 - Analyzed customer segment contribution
 - Evaluated state-wise and regional performance
-- Analyzed transaction types and payment activity
+- Analyzed transaction types and transaction performance
 - Tracked fees and taxes generated
-- Compared customer participation by gender
-- Analyzed year-over-year performance
+- Analyzed gender-based customer participation
+- Compared year-over-year performance
 
-**Dashboard Features:**
+#### 📊 Dashboard Features
+
 - Interactive KPI cards
-- Monthly trend analysis
-- Customer segmentation
+- Monthly transaction trend analysis
+- Customer segment analysis
 - State-wise performance
 - Transaction analysis
 - Fees and tax analysis
-- Interactive filters and slicers
+- Customer demographic analysis
+- Interactive slicers and filters
+- Business performance monitoring
 
-**Skills Demonstrated:**  
-Data Modeling • DAX • Power Query • Business Intelligence • Dashboard Development • Data Visualization
+#### 💡 Skills Demonstrated
+
+`Power BI` `DAX` `Power Query` `Data Modeling` `Business Intelligence` `Data Visualization` `Dashboard Development`
 
 ---
 
@@ -143,9 +178,10 @@ Data Modeling • DAX • Power Query • Business Intelligence • Dashboard De
 
 **Tools:** Power BI, Power Query, DAX, Data Modeling
 
-An interactive Power BI dashboard developed to analyze mobile phone sales performance, product trends, customer behavior and overall business performance.
+An interactive Power BI dashboard developed to analyze mobile phone sales performance, product trends, customer behavior, and overall business performance.
 
-**Key Analysis:**
+#### 🔍 Key Analysis
+
 - Analyzed overall mobile sales performance
 - Tracked sales quantity and revenue trends
 - Compared mobile brands and product performance
@@ -154,19 +190,35 @@ An interactive Power BI dashboard developed to analyze mobile phone sales perfor
 - Examined customer purchasing patterns
 - Analyzed monthly and yearly sales trends
 - Compared payment methods and sales performance
+- Evaluated product and regional performance
 
-**Dashboard Features:**
+#### 📊 Dashboard Features
+
 - Sales KPI cards
 - Revenue analysis
-- Product performance
-- Brand-wise analysis
+- Product performance analysis
+- Brand-wise sales analysis
 - Regional sales analysis
 - Customer analysis
-- Time-based sales trends
+- Monthly and yearly sales trends
+- Payment method analysis
 - Interactive slicers and filters
 
-**Skills Demonstrated:**  
-Power BI • DAX • Power Query • Data Modeling • Dashboard Design • Business Analysis
+#### 💡 Skills Demonstrated
+
+`Power BI` `DAX` `Power Query` `Data Modeling` `Dashboard Design` `Business Analysis` `Data Visualization`
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Deepmaisuriya&show_icons=true&hide_border=true&count_private=true" alt="Deep Maisuriya GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepmaisuriya&layout=compact&hide_border=true" alt="Top Languages"/>
+</p>
 
 ---
 
