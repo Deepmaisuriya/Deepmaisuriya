@@ -50,10 +50,6 @@ Data Analyst | Python | SQL | Excel | Power BI
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib"/>
   </a>
 
-  <a href="https://seaborn.pydata.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/doc/_static/logo-wide-lightbg.svg" width="100" height="40" alt="Seaborn"/>
-  </a>
-</p>
 
 ### 🗄️ SQL & Databases
 
@@ -207,18 +203,6 @@ An interactive Power BI dashboard developed to analyze mobile phone sales perfor
 #### 💡 Skills Demonstrated
 
 `Power BI` `DAX` `Power Query` `Data Modeling` `Dashboard Design` `Business Analysis` `Data Visualization`
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Deepmaisuriya&show_icons=true&hide_border=true&count_private=true" alt="Deep Maisuriya GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepmaisuriya&layout=compact&hide_border=true" alt="Top Languages"/>
-</p>
 
 ---
 
