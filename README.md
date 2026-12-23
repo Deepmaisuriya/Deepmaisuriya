@@ -38,7 +38,7 @@
 - Segmented customers by demographics and spending to identify high-value groups
 - Visualized product category preferences and purchasing trends
 
-![Customer Shopping Analysis](images/customer.png)
+![Customer Shopping Analysis](Images/customer.png)
 
 ### 💰 FinSight: Finance Analysis Dashboard
 **Tools:** Power BI, Power Query, DAX, Data Modeling
@@ -47,7 +47,7 @@
 - Compares successful, failed and pending transactions, plus fees and taxes
 - Breaks down performance by customer segment, gender, state and region
 
-![FinSight Dashboard](images/finsight.png)
+![FinSight Dashboard](Images/finsight.png)
 
 
 ### 📱 Mobile Sales Analysis Dashboard
@@ -57,7 +57,7 @@
 - Compares brands, products, regions and payment methods
 - Uses KPI cards and slicers to explore customer purchasing patterns
 
-![Mobile Sales Dashboard](images/mobile-sales.png)>
+![Mobile Sales Dashboard](Images/mobile-sales.png)>
 
 ---
 
